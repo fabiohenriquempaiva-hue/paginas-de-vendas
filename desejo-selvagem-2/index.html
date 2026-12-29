@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Protocolo do Desejo Selvagem</title>
+<meta name="description" content="O passo a passo em 3 fases pra acordar o lado selvagem da mulher que você quer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   PALETA — troque só estas variáveis (ou use data-tema no <body>)
+   ============================================================ */
+:root{
+  --cor:#3460dd;          /* principal: faixas, títulos coloridos */
+  --cor-2:#e27a86;        /* destaque secundário */
+  --grad:linear-gradient(90deg,#f9a24b,#e27a86 55%,#9a7fd6);
+  --escuro:#2e2a30;       /* seções escuras e rodapé */
+  --cta:#22a03a;          /* botão de compra */
+  --preco:#0c8f00;        /* parcela gigante */
+  --texto:#333;
+  --suave:#5c5c5c;
+  --fundo:#eeeef2;
+  --raio:26px;
+}
+body[data-tema="laranja"]{--cor:#ff5a2c;--cor-2:#ff5a2c;--grad:linear-gradient(90deg,#ff7a45,#ff4b1f);--escuro:#141414;--cta:#22a03a;--preco:#1f9a35}
+body[data-tema="azul"]{--cor:#0b6db3;--cor-2:#1a8fe0;--grad:linear-gradient(90deg,#0b6db3,#1a8fe0);--escuro:#1d5e9e;--cta:#0aa35a;--preco:#0b6db3;--fundo:#e6edf5}
+body[data-tema="teal"]{--cor:#2fae96;--cor-2:#d61e6e;--grad:linear-gradient(135deg,#d61e6e,#a3124f);--escuro:#262626;--cta:#10c45c;--preco:#d61e6e;--fundo:#eef6f3}
+body[data-tema="verde"]{--cor:#15803d;--cor-2:#22c55e;--grad:linear-gradient(90deg,#16a34a,#65c466);--escuro:#0f2e1d;--cta:#ff7a00;--preco:#15803d;--fundo:#eef6ef}
+body[data-tema="roxo"]{--cor:#6d28d9;--cor-2:#a855f7;--grad:linear-gradient(90deg,#6d28d9,#c026d3);--escuro:#1e1033;--cta:#22a03a;--preco:#6d28d9;--fundo:#f3effa}
+body[data-tema="rosa"]{--cor:#db2777;--cor-2:#f472b6;--grad:linear-gradient(90deg,#f472b6,#db2777);--escuro:#3a1027;--cta:#22a03a;--preco:#db2777;--fundo:#fbeff5}
+body[data-tema="vermelho"]{--cor:#c81e1e;--cor-2:#ef4444;--grad:linear-gradient(90deg,#b91c1c,#ef4444);--escuro:#160909;--cta:#22a03a;--preco:#c81e1e;--fundo:#f6eeee}
+body[data-tema="dourado"]{--cor:#a8801a;--cor-2:#d4a52a;--grad:linear-gradient(90deg,#8a6512,#d4a52a);--escuro:#111111;--cta:#22a03a;--preco:#a8801a;--fundo:#f5f2ea}
+body[data-tema="caramelo"]{--cor:#9a4f1c;--cor-2:#e07a3f;--grad:linear-gradient(90deg,#9a4f1c,#e07a3f);--escuro:#2b1a10;--cta:#22a03a;--preco:#9a4f1c;--fundo:#f8f1ea}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Poppins,system-ui,sans-serif;color:var(--texto);background:var(--fundo);line-height:1.5;font-size:16px;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;display:block}
+b,strong{font-weight:700}
+.wrap{max-width:480px;margin:0 auto;padding:0 20px}
+section{padding:44px 0}
+.claro{background:linear-gradient(180deg,#f6f6f8,var(--fundo))}
+.branco{background:#fff}
+.escuro{background:var(--escuro);color:#fff}
+.faixa{background:var(--grad);color:#fff;text-align:center;padding:26px 0}
+.faixa-cor{background:var(--cor);color:#fff;text-align:center;padding:26px 0}
+.faixa h2,.faixa-cor h2{color:#fff;font-weight:600}
+.center{text-align:center}
+
+h1,h2,h3{line-height:1.22;letter-spacing:-.01em}
+h1{font-size:27px;font-weight:600;color:var(--suave);text-align:center}
+h2{font-size:24px;font-weight:500;color:var(--suave);text-align:center}
+h3{font-size:20px;font-weight:600;color:var(--suave)}
+.escuro h2,.escuro h3{color:#fff}
+.hl{color:var(--cor);font-weight:700}
+.hl2{color:var(--cor-2);font-weight:700}
+.forte{color:#222;font-weight:800}
+.escuro .forte{color:#fff}
+.vermelho{color:#bf1c18;font-weight:600}
+.verde{color:#01891d;font-weight:600}
+.sub{color:#5b9dbd;font-size:16px;text-align:center;margin-top:12px}
+.mt{margin-top:18px}.mt2{margin-top:28px}
+p+p{margin-top:14px}
+
+/* placeholder de texto — remova a classe ao preencher */
+.ph{background:#fff3c4;border-bottom:2px dashed #e0a800;padding:0 3px;border-radius:3px}
+.escuro .ph,.faixa .ph,.faixa-cor .ph,.pre .ph,.btn .ph,footer .ph,.selo .ph,.tag-grad .ph{color:inherit;background:rgba(255,255,255,.18);border-color:#ffd54a}
+
+/* placeholder de imagem */
+.img-ph{border:2px dashed #b9b9c6;border-radius:20px;background:repeating-linear-gradient(45deg,#f3f3f7 0 12px,#ebebf1 12px 24px);color:#7a7a8c;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;min-height:220px}
+.img-ph.alto{min-height:340px}.img-ph.baixo{min-height:150px}
+.escuro .img-ph{background:repeating-linear-gradient(45deg,#3a363c 0 12px,#332f35 12px 24px);border-color:#6b6670;color:#bbb}
+.circulo{border-radius:50%;aspect-ratio:1;max-width:320px;margin:0 auto;background:var(--grad);padding:6px}
+.circulo .img-ph{border-radius:50%;height:100%;min-height:0;border:none}
+
+/* topo */
+.logo{padding:18px 0;text-align:center;background:#fff}
+.logo .img-ph{min-height:48px;max-width:190px;margin:0 auto;border-radius:10px;padding:8px}
+.pre{background:var(--cor);color:#fff;text-align:center;font-size:15px;font-weight:500;padding:12px 20px;line-height:1.35}
+
+/* pílulas */
+.pilulas{display:grid;gap:10px;margin:22px 0}
+.pilula{border:1px solid #cfcfd8;border-radius:14px;padding:10px 14px;text-align:center;color:var(--suave);background:#fff}
+.tag{display:inline-block;border-radius:999px;padding:7px 20px;font-weight:500;font-size:15px}
+.tag-escura{background:#2b2b2b;color:#fff}
+.tag-grad{background:var(--grad);color:#fff}
+.tag-borda{border:2px solid var(--cor);color:var(--cor);font-weight:600;font-size:20px;padding:4px 24px}
+.estrelas{color:#f5a623;font-size:22px;letter-spacing:2px}
+
+/* prova */
+.prova{position:relative;margin-top:44px}
+.prova .selo{position:absolute;top:-22px;left:50%;transform:translateX(-50%);width:86%;background:var(--grad);color:#fff;text-align:center;border-radius:16px;padding:8px 12px;font-size:14px;line-height:1.3;z-index:2;box-shadow:0 6px 18px rgba(0,0,0,.15)}
+.prova .img-ph{min-height:300px;cursor:zoom-in}
+
+/* dor */
+.baloes{position:relative}
+.alerta{background:#fff;border-radius:var(--raio);overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,.08);text-align:center}
+.alerta .topo{background:var(--grad);height:70px;position:relative}
+.alerta .icone{width:74px;height:74px;border-radius:50%;background:#fff;position:absolute;left:50%;bottom:-37px;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;font-size:36px;box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.alerta .corpo{padding:52px 22px 26px}
+.alerta h3{color:#222;font-size:20px}
+.pergunta{background:#fff;border:1px solid #ddd;border-radius:var(--raio);padding:26px 22px;text-align:center;font-size:17px}
+.pergunta .sim{display:block;margin-top:16px;font-weight:700;text-decoration:underline;color:#222}
+
+.pensa{position:absolute;right:2.5%;top:3%;width:39%;aspect-ratio:1.12;border-radius:50%;background:#fff;color:#160909;display:grid;place-items:center;text-align:center;font-weight:700;font-size:clamp(14px,4vw,18px);line-height:1.2;padding:8px}
+.pensa:before,.pensa:after{content:"";position:absolute;border-radius:50%;background:#fff}
+.pensa:before{width:16px;height:16px;left:1%;bottom:0}.pensa:after{width:9px;height:9px;left:-9%;bottom:-5%}
+
+/* cartões */
+.cards{display:grid;gap:18px;margin-top:26px}
+.grid2{grid-template-columns:1fr 1fr;gap:12px}
+.card{background:#fff;border-radius:var(--raio);padding:22px;box-shadow:0 8px 24px rgba(0,0,0,.06);border-bottom:4px solid var(--cor)}
+.card h3{text-align:center;margin-bottom:12px}
+.card .painel{background:#e7e7ee;border-radius:20px;margin-top:16px}
+.card .painel .img-ph{background:transparent;border:none;min-height:200px}
+.beneficio{text-align:center;padding:18px 12px;font-size:14.5px}
+.beneficio .ic{font-size:30px;margin-bottom:8px}
+
+/* passos */
+.passos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:22px}
+.passo{background:#fff;color:#333;border-radius:8px;padding:16px 8px;text-align:center;font-size:13px;line-height:1.25}
+.passo .ic{font-size:30px}.passo b{display:block;font-size:16px;margin-top:6px}
+
+/* checklist */
+.check{list-style:none;display:grid;gap:14px}
+.check li{padding-left:32px;position:relative}
+.check li:before{content:"✅";position:absolute;left:0;top:0}
+.check.x li:before{content:"👉"}
+
+/* recap */
+.recap{background:#fff;border-radius:var(--raio);padding:10px 22px 22px;box-shadow:0 8px 24px rgba(0,0,0,.06)}
+.recap .linha{display:flex;justify-content:space-between;gap:14px;align-items:center;padding:14px 0;border-bottom:1.5px dashed #9a9aa6;font-size:15px}
+.recap .linha span:first-child{padding-left:28px;position:relative}
+.recap .linha span:first-child:before{content:"✅";position:absolute;left:0}
+.recap .linha s{color:#d11;font-weight:700;white-space:nowrap;text-decoration-thickness:2px}
+.recap .total{text-align:center;font-size:22px;font-weight:600;color:#222;padding-top:20px}
+.recap .total s{color:#d11}
+
+/* oferta */
+.oferta{background:#fff;border-radius:var(--raio);padding:22px;text-align:center;box-shadow:0 14px 40px rgba(0,0,0,.10)}
+.oferta .sep{border-top:1.5px dashed #999;margin:16px 0}
+.oferta .de{font-size:20px;color:#222}
+.oferta .de s{text-decoration-color:#e11;text-decoration-thickness:3px}
+.oferta .parcela{font-size:clamp(34px,10.5vw,46px);white-space:nowrap;font-weight:800;color:var(--preco);line-height:1.1;margin:6px 0}
+.oferta .vista{font-size:18px;color:#6a6a6a}
+.btn{display:block;width:100%;background:var(--cta);color:#fff;text-decoration:none;font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:18px 16px;border-radius:14px;margin-top:18px;position:relative;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.15);transition:transform .15s}
+.btn:active{transform:scale(.98)}
+.btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:brilho 3.2s ease-in-out infinite}
+@keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
+.selos{display:flex;justify-content:center;gap:14px;margin-top:16px;font-size:11px;color:#555;line-height:1.1;text-align:left}
+.selos div{display:flex;align-items:center;gap:5px}
+.selos i{font-style:normal;font-size:20px}
+
+/* como recebe */
+.recebe{text-align:center;padding:22px}
+.recebe .ic{font-size:34px;color:var(--cor)}
+.recebe h3{font-size:17px;color:#222;margin:6px 0;text-align:center;text-transform:uppercase}
+.recebe p{font-size:14px}
+
+/* opções */
+.opcao{border-radius:var(--raio);padding:24px;text-align:left}
+.opcao h3{font-size:22px;text-align:center}
+.opcao .nome{text-align:center;font-size:20px;margin:6px 0 16px}
+.op1{background:linear-gradient(180deg,#fdeaea,#fff);border-bottom:4px solid #bf1c18}
+.op2{background:linear-gradient(180deg,#e7f6ea,#fff);border-bottom:4px solid #01891d}
+
+/* criador */
+.criador p{font-size:16.5px}
+
+/* faq */
+details{background:#fff;border-radius:14px;margin-top:10px;padding:0 18px;box-shadow:0 3px 10px rgba(0,0,0,.04)}
+summary{cursor:pointer;list-style:none;font-weight:600;padding:16px 0;display:flex;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";color:var(--cor);font-weight:800}
+details[open] summary:before{content:"–"}
+details p{padding-bottom:16px;color:#555;font-size:15px}
+
+/* rodapé */
+footer{background:var(--escuro);color:#eee;text-align:center;font-size:14px;padding:36px 0 34px}
+footer .legal{font-size:13px;opacity:.85;margin-top:18px}
+footer .cnpj{background:rgba(0,0,0,.25);padding:14px;margin-top:26px;font-size:14px}
+footer a{color:#fff}
+
+/* aparecer ao rolar (leve) */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.btn:after{display:none}}
+
+/* recap: risco animado ao rolar (um valor por vez, depois o total) */
+.recap .linha s,.recap .total s{text-decoration:none;position:relative;display:inline-block}
+.recap .linha s:after,.recap .total s:after{content:"";position:absolute;left:-3px;top:50%;height:2.5px;width:0;background:#d11;border-radius:2px;transform:translateY(-50%) rotate(-4deg);transition:width .45s ease-out}
+.recap .risca:after{width:calc(100% + 6px)!important}
+.recap .total s:after{height:3.5px}
+@media (prefers-reduced-motion:reduce){.recap s:after{width:calc(100% + 6px);transition:none}}
+
+
+/* wordmark do produto (sem imagem de logo) */
+.marca{font-weight:800;font-size:28px;letter-spacing:-.02em;color:#160909;line-height:1;text-transform:uppercase}
+.marca small{margin:0 0 4px}
+.marca i{font-style:normal;color:var(--cor)}
+.marca small{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;color:#8a5a5a;margin-top:4px}
+footer .marca{color:#fff}
+.oferta .marca{margin-top:14px}
+.circulo{max-width:380px;background:var(--grad)}
+.hero-quadro{max-width:440px;margin:0 auto;border-radius:20px;overflow:hidden;box-shadow:0 14px 34px rgba(0,0,0,.25)}
+.hero-quadro .hero-img{width:100%;height:auto;display:block}
+.baloes img,.card .painel img,.combo-img{width:100%;height:auto;border-radius:18px}
+.card .painel{background:transparent;margin:16px -12px 0}
+.combo-img{margin-bottom:14px}
+.logo-img{display:block;width:min(270px,80%);height:auto;margin:0 auto}
+header.logo .logo-img{width:min(230px,70%)}
+.email-nc{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;font-weight:600}
+
+/* celular animado do topo */
+.hero-cel{padding-bottom:0!important;overflow:hidden}
+.cel{position:relative;width:min(318px,88%);height:474px;margin:28px auto -10px;padding:11px 11px 0;border-radius:58px 58px 0 0;background:#0b0b0d;box-shadow:inset 0 0 0 2px #8d9097,inset 0 0 0 4px #2b2c30,0 -2px 30px rgba(0,0,0,.16)}
+.cel:before,.cel:after{content:"";position:absolute;width:4px;background:linear-gradient(90deg,#55575d,#26272b)}
+.cel:before{left:-3px;top:112px;height:30px;border-radius:3px 0 0 3px;box-shadow:0 54px 0 #3a3b40,0 74px 0 #3a3b40,0 122px 0 #3a3b40,0 142px 0 #3a3b40}
+.cel:after{right:-3px;top:170px;height:82px;border-radius:0 3px 3px 0}
+.cel .tela{position:relative;height:100%;border-radius:47px 47px 0 0;overflow:hidden;color:#fff;padding:15px 14px 0;background:radial-gradient(130% 62% at 50% 0,var(--cor),transparent 78%),color-mix(in srgb,var(--cor) 26%,#0a0a0c)}
+.cel .tela:before{content:"";position:absolute;inset:0;background:radial-gradient(130% 62% at 50% 0,var(--antes,#c9342e),transparent 78%),color-mix(in srgb,var(--antes,#c9342e) 20%,#0a0a0c);transition:opacity 1.2s ease}
+.cel.fim .tela:before{opacity:0}
+.cel .tela>*{position:relative}
+.cel .st{display:flex;justify-content:space-between;align-items:center;height:28px;padding:0 16px;font-size:14px;font-weight:600}
+.cel .st svg{display:block;height:12px;width:auto}
+.cel .ilha{position:absolute!important;left:50%;top:14px;width:92px;height:27px;margin-left:-46px;border-radius:20px;background:#000}
+.cel .rot{text-align:center;font-size:14.5px;font-weight:500;opacity:.9;margin-top:30px}
+.cel .num{text-align:center;font-size:var(--tam,46px);font-weight:700;line-height:1.15;letter-spacing:-.02em;margin:2px 0 12px;white-space:nowrap}
+.cel .cena{display:block;width:100%;height:auto;overflow:visible}
+.cel .cena text{font-family:inherit;font-weight:600;font-size:12px;fill:#fff;text-anchor:middle}
+.cel [data-n]{transform-box:fill-box;transition:opacity .5s ease,transform .7s cubic-bezier(.2,1.3,.4,1),stroke-dashoffset .9s ease}
+.cel .surge{opacity:0}.cel .surge.on{opacity:1}
+.cel .pop{opacity:0;transform:scale(.2);transform-origin:center}.cel .pop.on{opacity:1;transform:none}
+.cel .enche{transform:scaleY(0);transform-origin:50% 100%;transition-timing-function:ease-out}.cel .enche.on{transform:none}
+.cel .some.on{opacity:0}
+.cel .fogo{opacity:0;transform:scale(.6);transform-origin:50% 100%}.cel .fogo.on{opacity:1;transform:none}.cel .treme{transform-origin:0 0;animation:treme .9s ease-in-out infinite alternate}@keyframes treme{0%{transform:scale(1,1) skewX(0)}35%{transform:scale(.97,1.05) skewX(-2deg)}70%{transform:scale(1.02,.98) skewX(2deg)}100%{transform:scale(.98,1.06) skewX(-1deg)}}@media (prefers-reduced-motion:reduce){.cel .treme{animation:none}}
+</style>
+<!-- Meta Pixel: Desejo Selvagem -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1210467234768255');
+fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Protocolo do Desejo Selvagem - pagina 2',value:37,currency:'BRL'});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('a[data-checkout]'))fbq('trackCustom','CliqueNoBotao',{value:37,currency:'BRL'})});
+</script>
+<!-- Fim Meta Pixel -->
+</head>
+<body data-tema="vermelho">
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1210467234768255&ev=PageView&noscript=1"></noscript>
+
+<!-- 1. LOGO -->
+<header class="logo"><img class="logo-img" src="assets/logo-claro.webp" alt="Protocolo do Desejo Selvagem" width="700" height="174" decoding="async"></header>
+
+<!-- 2. PRÉ-HEADLINE -->
+<div class="pre">Papo de homem pra homem: toda mulher tem um <b>LADO SELVAGEM</b>. E dá pra acordar.</div>
+
+<!-- 3. HERO -->
+<section class="branco hero-cel">
+  <div class="wrap">
+    <h1>Se você já tivesse acordado o <span class="hl">lado selvagem</span> dela, hoje era ela que podia estar te chamando</h1>
+    <p class="sub">Cara, desejo não é sorte. Tem uma ordem: ela relaxa, confia, fica curiosa e fica a fim</p>
+    <div class="pilulas">
+      <div class="pilula">✅ 3 fases, na ordem em que o desejo acende</div>
+      <div class="pilula">✅ Funciona no rolê e no direct</div>
+      <div class="pilula">✅ Apostila digital, acesso na hora</div>
+    </div>
+    <div class="cel" role="img" aria-label="Termômetro que sai do frio e sobe até pegar fogo" data-valores="Só amigo|Relaxada|Confiando|Curiosa|A fim de você" data-rotulos="Como ela te vê|O clima esquentou" style="--antes:#35557f;--tam:36px">
+      <div class="tela">
+        <div class="st"><span class="hora">9:41</span><svg viewBox="0 0 62 12" fill="#fff" aria-hidden="true"><rect y="8" width="3" height="4" rx="1"/><rect x="4.6" y="5.6" width="3" height="6.4" rx="1"/><rect x="9.2" y="3" width="3" height="9" rx="1"/><rect x="13.8" width="3" height="12" rx="1"/><path d="M29 12l2.3-2.8a3.6 3.6 0 0 0-4.6 0zM25.2 7.4a6 6 0 0 1 7.6 0l1.5-1.8a8.4 8.4 0 0 0-10.6 0zM22.3 3.9a10.6 10.6 0 0 1 13.4 0l1.5-1.8a13 13 0 0 0-16.4 0z"/><rect x="40.5" y=".5" width="18" height="11" rx="3.2" fill="none" stroke="#fff" opacity=".6"/><rect x="42" y="2" width="12" height="8" rx="2"/><rect x="59.6" y="4" width="1.6" height="4" rx=".8" opacity=".6"/></svg></div>
+        <div class="ilha"></div>
+        <div class="rot">Como ela te vê</div>
+        <div class="num">Só amigo</div>
+        <svg class="cena" viewBox="0 0 264 300" aria-hidden="true"><defs><linearGradient id="hg" gradientUnits="userSpaceOnUse" x1="0" y1="190" x2="0" y2="16"><stop offset="0" stop-color="#ff3b30"/><stop offset=".55" stop-color="#ff6a2b"/><stop offset="1" stop-color="#ffc02e"/></linearGradient>
+<clipPath id="tb"><rect x="69" y="10" width="30" height="196" rx="15"/></clipPath></defs>
+<path d="M61 178V25a23 23 0 0 1 46 0V178a40 40 0 1 1-46 0z" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-opacity=".9" stroke-width="4" stroke-linejoin="round"/>
+<rect x="69" y="168" width="30" height="44" fill="#6fb4ff"/><circle cx="84" cy="211" r="30" fill="#6fb4ff"/>
+<g class="surge" data-n="1"><rect x="69" y="160" width="30" height="44" fill="#ff3b30"/><circle cx="84" cy="211" r="30" fill="#ff3b30"/></g><g clip-path="url(#tb)"><rect class="enche" data-n="1" x="69" y="136" width="30" height="36" fill="url(#hg)"/><rect class="enche" data-n="2" x="69" y="98" width="30" height="39" fill="url(#hg)"/><rect class="enche" data-n="3" x="69" y="58" width="30" height="41" fill="url(#hg)"/><rect class="enche" data-n="4" x="69" y="16" width="30" height="43" fill="url(#hg)"/></g><path d="M76 34V160" stroke="#fff" stroke-opacity=".45" stroke-width="5" stroke-linecap="round"/><path d="M67 200a20 20 0 0 1 9-11" stroke="#fff" stroke-opacity=".6" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M115 24h16" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 42h9" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 60h16" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 78h9" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 96h16" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 114h9" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 132h16" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 150h9" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><path d="M115 168h16" stroke="#fff" stroke-opacity=".7" stroke-width="3" stroke-linecap="round"/><g class="some" data-n="1" stroke="#dfeaff" stroke-width="5" stroke-linecap="round"><path d="M196 150v72M165 168l62 36M227 168l-62 36M186 158l10 9 10-9M186 214l10-9 10 9"/></g><g transform="translate(196 236) scale(0.42)"><g class="fogo" data-n="1"><g class="treme"><path d="M0 0C-34 0-46-24-42-48C-39-66-28-74-25-92C-16-86-12-78-12-68C-2-84 2-104-6-124C22-112 34-88 32-66C38-70 40-76 40-82C48-66 48-52 45-38C41-14 26 0 0 0Z" fill="#ff3d1f"/><path d="M0 0C-22 0-30-16-27-32C-25-44-16-50-14-62C-6-56-4-50-4-44C4-54 6-66 2-78C20-66 27-48 26-34C25-14 18 0 0 0Z" fill="#ff9320"/><path d="M0 0C-13 0-17-10-15-19C-13-28-5-32-3-42C8-34 15-26 15-17C15-7 10 0 0 0Z" fill="#ffe27a"/></g></g></g><g transform="translate(196 236) scale(0.72)"><g class="fogo" data-n="2"><g class="treme"><path d="M0 0C-34 0-46-24-42-48C-39-66-28-74-25-92C-16-86-12-78-12-68C-2-84 2-104-6-124C22-112 34-88 32-66C38-70 40-76 40-82C48-66 48-52 45-38C41-14 26 0 0 0Z" fill="#ff3d1f"/><path d="M0 0C-22 0-30-16-27-32C-25-44-16-50-14-62C-6-56-4-50-4-44C4-54 6-66 2-78C20-66 27-48 26-34C25-14 18 0 0 0Z" fill="#ff9320"/><path d="M0 0C-13 0-17-10-15-19C-13-28-5-32-3-42C8-34 15-26 15-17C15-7 10 0 0 0Z" fill="#ffe27a"/></g></g></g><g transform="translate(196 236) scale(1.02)"><g class="fogo" data-n="3"><g class="treme"><path d="M0 0C-34 0-46-24-42-48C-39-66-28-74-25-92C-16-86-12-78-12-68C-2-84 2-104-6-124C22-112 34-88 32-66C38-70 40-76 40-82C48-66 48-52 45-38C41-14 26 0 0 0Z" fill="#ff3d1f"/><path d="M0 0C-22 0-30-16-27-32C-25-44-16-50-14-62C-6-56-4-50-4-44C4-54 6-66 2-78C20-66 27-48 26-34C25-14 18 0 0 0Z" fill="#ff9320"/><path d="M0 0C-13 0-17-10-15-19C-13-28-5-32-3-42C8-34 15-26 15-17C15-7 10 0 0 0Z" fill="#ffe27a"/></g></g></g><g transform="translate(196 236) scale(1.36)"><g class="fogo" data-n="4"><g class="treme"><path d="M0 0C-34 0-46-24-42-48C-39-66-28-74-25-92C-16-86-12-78-12-68C-2-84 2-104-6-124C22-112 34-88 32-66C38-70 40-76 40-82C48-66 48-52 45-38C41-14 26 0 0 0Z" fill="#ff3d1f"/><path d="M0 0C-22 0-30-16-27-32C-25-44-16-50-14-62C-6-56-4-50-4-44C4-54 6-66 2-78C20-66 27-48 26-34C25-14 18 0 0 0Z" fill="#ff9320"/><path d="M0 0C-13 0-17-10-15-19C-13-28-5-32-3-42C8-34 15-26 15-17C15-7 10 0 0 0Z" fill="#ffe27a"/></g></g></g></svg>
+      </div>
+    </div>
+    <script>
+(function(){var c=document.querySelector('.cel');if(!c)return;var v=c.dataset.valores.split('|'),r=(c.dataset.rotulos||'').split('|'),num=c.querySelector('.num'),rot=c.querySelector('.rot'),el=[].slice.call(c.querySelectorAll('[data-n]')),t,u=v.length-1,h=new Date();
+c.querySelector('.hora').textContent=h.getHours()+':'+('0'+h.getMinutes()).slice(-2);
+function poe(i){num.textContent=v[i];if(r.length>1)rot.textContent=r[i<u?0:1];el.forEach(function(e){e.classList.toggle('on',+e.dataset.n<=i)});c.classList.toggle('fim',i===u)}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return poe(u);
+function vai(i){poe(i);t=setTimeout(function(){vai(i<u?i+1:0)},i===0?1700:i===u?3600:950)}
+poe(0);new IntersectionObserver(function(e){clearTimeout(t);if(e[0].isIntersecting)vai(0)},{threshold:.2}).observe(c)})();
+</script>
+  </div>
+</section>
+
+<!-- 5. DOR / RUMINAÇÃO -->
+<section class="claro">
+  <div class="wrap">
+    <h2>Pensa comigo um minuto...</h2>
+    <h2 class="mt">Sabe aquele cara que nem é bonito, nem tem dinheiro, e a mulher é <span class="forte">DOIDA</span> por ele?</h2>
+    <p class="center mt vermelho">Todo mundo conhece um. E sabe o que acontece? Do lado dele, ela sente alguma coisa.</p>
+    <div class="baloes mt rv"><img src="assets/desejo.webp" alt="Homem confiante com o celular na mão e a mulher que ele quer olhando pra ele" width="492" height="760" decoding="async"><span class="pensa">Olha o jeito que ela me olha</span></div>
+    <div class="alerta mt2 rv">
+      <div class="topo"><div class="icone">🔥</div></div>
+      <div class="corpo">
+        <h3>Ele não tem uma frase mágica. Ele só acorda nela um lado que os outros caras nem sabem que existe.</h3>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. VIRADA -->
+<section class="branco">
+  <div class="wrap">
+    <div class="pergunta rv">
+      <h3 class="center forte" style="margin-bottom:12px">Agora eu te pergunto...</h3>
+      <p>Se você soubesse fazer ela sentir isso do seu lado, com o olhar, a chegada e o clima certo...</p>
+      <p>... isso mudaria o seu jogo?</p>
+      <span class="sim">Se você respondeu "SIM", então bora: o Protocolo do Desejo Selvagem é pra você!</span>
+    </div>
+    <p class="center mt2">Você deve estar pensando: <b>"pra ela me desejar, eu tinha que ter mais confiança"</b>. Eu entendo. Só que é justamente o contrário.</p>
+    <p class="center mt">Lembra de uma vez em que uma mulher te olhou diferente? Na hora você ficou mais solto, mais engraçado, até mais bonito. A confiança não veio antes. Veio quando você sentiu que <b>ela te queria</b>.</p>
+    <p class="center mt">É isso que o <b>Protocolo do Desejo Selvagem</b> te mostra: <b>3 fases</b> e <b>4 Chaves</b> pra acordar esse lado dela. Ela relaxa, confia, fica curiosa e fica a fim de você.</p>
+  </div>
+</section>
+<div class="faixa"><div class="wrap"><h2>Mulher não fica a fim pelo que você fala. Fica pelo que ela sente do seu lado.</h2></div></div>
+
+<!-- 7. BENEFÍCIOS -->
+<section class="claro">
+  <div class="wrap">
+    <h2>Com o <span class="forte">Protocolo do Desejo Selvagem</span> você vai:</h2>
+    <div class="cards grid2">
+      <div class="card beneficio rv"><div class="ic">🔓</div><b>Chegar nela</b> de boa e deixar ela à vontade com você</div>
+      <div class="card beneficio rv"><div class="ic">👀</div><b>Deixar ela curiosa</b> pra saber mais de você</div>
+      <div class="card beneficio rv"><div class="ic">🔍</div><b>Descobrir a vontade escondida</b> dela com o Raio-X Dela</div>
+      <div class="card beneficio rv"><div class="ic">🧲</div><b>Ficar na cabeça dela</b> com O Gatilho</div>
+      <div class="card beneficio rv"><div class="ic">🚪</div><b>Deixar de ser o amigo</b> e virar o cara que ela quer</div>
+      <div class="card beneficio rv"><div class="ic">🔥</div><b>Esquentar o clima</b> sem forçar, no tempo dela</div>
+    </div>
+  </div>
+</section>
+
+<!-- 8. PASSO A PASSO -->
+<section class="escuro">
+  <div class="wrap center">
+    <h2>É simples, cara. São só 4 passos pra usar o <span class="forte">Protocolo</span></h2>
+    <div class="mt"><span class="tag tag-grad">⏰ Comece a aplicar hoje mesmo!</span></div>
+    <div class="passos">
+      <div class="passo"><div class="ic">📩</div><b>Passo 01</b>Receba o acesso no e-mail</div>
+      <div class="passo"><div class="ic">📱</div><b>Passo 02</b>Abra a apostila no celular</div>
+      <div class="passo"><div class="ic">💬</div><b>Passo 03</b>Leia a fase em que você está com ela</div>
+      <div class="passo"><div class="ic">🔥</div><b>Passo 04</b>Aplique no próximo rolê</div>
+    </div>
+  </div>
+</section>
+
+<!-- 9. ENTREGÁVEIS -->
+<div class="faixa"><div class="wrap"><h2>Olha como o desejo dela esquenta, fase por fase:</h2></div></div>
+<section class="claro">
+  <div class="wrap cards">
+    <div class="card rv"><h3>Fase 1, A Chegada: ela relaxa e já fica curiosa</h3><p>O olhar, a posição, a distância. Você faz o <b>Chega e Vaza</b>, deixa um <b>Gancho</b> no ar e vai embora na melhor parte. Ela fica com você na cabeça.</p><div class="painel"><img src="assets/fase-1.webp" alt="Páginas da Fase 1, A Chegada, no tablet e no celular" width="1000" height="856" decoding="async"></div></div>
+    <div class="card rv"><h3>Fase 2, O Papo: ela confia e começa a te querer</h3><p>Com a <b>Sintonia</b> e o <b>Efeito Espelho</b>, parece que vocês se conhecem faz tempo. O <b>Raio-X Dela</b> mostra a vontade que ela esconde. E <b>O Gatilho</b> faz ela lembrar de você depois.</p><div class="painel"><img src="assets/fase-2.webp" alt="Páginas do Raio-X Dela no tablet e no celular" width="510" height="440" decoding="async"></div></div>
+    <div class="card rv"><h3>Fase 3, A Reta Final: o clima esquenta entre vocês dois</h3><p>Você usa o <b>Filminho na Cabeça</b> e a <b>Frase que Solta</b>, e entende <b>Os 4 Freios Dela</b>, aquilo que segura a mulher mesmo quando ela tá a fim. Sempre no tempo dela. E se ela não quiser, não é não.</p><div class="painel"><img src="assets/fase-3.webp" alt="Páginas de Os 4 Freios Dela no tablet e no celular" width="510" height="440" decoding="async"></div></div>
+  </div>
+</section>
+
+<!-- 10. BÔNUS -->
+<div class="faixa"><div class="wrap"><h2>E calma, que tem mais.<br>Isso aqui vai junto, de bônus:</h2></div></div>
+<section class="claro">
+  <div class="wrap cards">
+    <div class="card rv"><h3>Bônus 1: Arsenal de Falas Prontas</h3><p>Deu branco? Tá aqui. São 21 falas separadas por fase, da chegada ao convite. Você escolhe uma e deixa com o seu jeito.</p><div class="painel"><img src="assets/bonus-1.webp" alt="Bônus 1, Arsenal de Falas Prontas" width="510" height="482" decoding="async"></div></div>
+    <div class="card rv"><h3>Bônus 2: Checklist do Pré-Jogo</h3><p>Aquela olhada rápida antes de sair de casa. O que conferir antes, durante e depois do encontro, pra você ir tranquilo.</p><div class="painel"><img src="assets/bonus-2.webp" alt="Bônus 2, Checklist do Pré-Jogo" width="510" height="482" decoding="async"></div></div>
+  </div>
+</section>
+
+<!-- 12. PARA QUEM É -->
+<section class="claro">
+  <div class="wrap">
+    <h2>O <span class="forte">Protocolo do Desejo Selvagem</span> é pra você se:</h2>
+    <div class="card mt2 rv" style="border-bottom:0">
+      <ul class="check">
+        <li>Você quer ver ela te chamando primeiro</li>
+        <li>Cansou de ser "o amigão" e quer que ela te veja como homem</li>
+        <li>É gente boa e quer continuar sendo, só que desejado</li>
+        <li>É mais na sua e quer chegar nela sem virar personagem</li>
+        <li>Já fica com ela e quer que ela fique mais a fim</li>
+        <li>Acha cantada pronta uma vergonha (a gente também acha)</li>
+      </ul>
+    </div>
+    <div class="center mt2"><span class="tag tag-escura">Enfim...</span></div>
+    <h2 class="mt">Se você quer ser aquele cara que ela não tira da cabeça...<br><span class="hl">o Protocolo do Desejo Selvagem é pra você!</span></h2>
+  </div>
+</section>
+
+<!-- 13. RECAPITULANDO -->
+<section class="branco">
+  <div class="wrap">
+    <h2 style="font-size:20px">RECAPITULANDO...</h2>
+    <h2 class="mt">Olha tudo o que vai hoje pro seu celular com o <span class="forte">Protocolo do Desejo Selvagem</span></h2>
+    <div class="recap mt2">
+      <div class="linha"><span>Fase 1: A Chegada</span><s>R$ 17,00</s></div>
+      <div class="linha"><span>Fase 2: O Papo</span><s>R$ 27,00</s></div>
+      <div class="linha"><span>Fase 3: A Reta Final</span><s>R$ 17,00</s></div>
+      <div class="linha"><span>Bônus 1: Arsenal de Falas Prontas</span><s>R$ 17,00</s></div>
+      <div class="linha"><span>Bônus 2: Checklist do Pré-Jogo</span><s>R$ 9,00</s></div>
+      <div class="total">Tudo isso junto: <s>R$ 87,00</s></div>
+    </div>
+  </div>
+</section>
+<div class="faixa"><div class="wrap"><h2>Mas relaxa. Hoje você leva tudo, com os bônus, pelo preço de um lanche:</h2></div></div>
+
+<!-- 15. OFERTA (BOTÃO 1) -->
+<section class="claro" id="oferta">
+  <div class="wrap">
+    <div class="oferta rv">
+      <img src="assets/combo.webp" alt="Apostila Protocolo do Desejo Selvagem com os 2 bônus" width="1000" height="655" decoding="async" class="combo-img">
+      <img class="logo-img" src="assets/logo-claro.webp" alt="Protocolo do Desejo Selvagem" width="700" height="174" decoding="async">
+      <div class="sep"></div>
+      <p class="de">De <s>R$ 87,00</s> hoje por:</p>
+      <p class="parcela">R$ 37,00</p>
+      <p class="vista">à vista ou em até 12x no cartão</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/bLzNovP?src=pagina2">QUERO DESPERTAR O DESEJO DELA HOJE POR R$ 37</a>
+      <div class="sep"></div>
+      <div class="selos"><div><i>🛡️</i>Compra<br>Segura</div><div><i>🏅</i>Satisfação<br>Garantida</div><div><i>🔒</i>Privacidade<br>Protegida</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 16. COMO RECEBE -->
+<section class="branco">
+  <div class="wrap">
+    <h2>Você já começa hoje. Olha como é fácil:</h2>
+    <div class="cards">
+      <div class="card recebe rv"><div class="ic">✉️</div><h3>Acesse seu e-mail</h3><p>O acesso chega logo depois que o pagamento é confirmado.</p></div>
+      <div class="card recebe rv"><div class="ic">📱</div><h3>Abra a apostila</h3><p>A apostila e os 2 bônus abrem no celular ou no computador. Só você vê.</p></div>
+      <div class="card recebe rv"><div class="ic">👍</div><h3>Tudo pronto!</h3><p>Lê a Fase 1 hoje e já testa na próxima vez que encontrar ela.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 17. DUAS OPÇÕES -->
+<section class="claro">
+  <div class="wrap">
+    <h2>Agora é com você. São <span class="hl">duas escolhas</span>:</h2>
+    <div class="cards">
+      <div class="opcao op1 rv"><h3>❌ Opção 1</h3><p class="nome vermelho">Sem o Protocolo</p><ul class="check x"><li>Fechar a página e deixar do jeito que tá</li><li>Continuar esperando ela te notar sozinha</li><li>Ficar na dúvida se podia ter rolado</li></ul></div>
+      <div class="opcao op2 rv"><h3>✅ Opção 2</h3><p class="nome verde">Com o Protocolo</p><ul class="check"><li>Saber o que ela precisa sentir, e em que ordem</li><li>Acordar o lado selvagem dela, fase por fase</li><li>Ver ela te olhando de um jeito diferente</li></ul></div>
+    </div>
+    <h2 class="mt2">Daqui a uma semana, <span class="hl">você vai gostar de ter começado hoje.</span></h2>
+    <p class="center mt">Toca no botão abaixo pra começar a acordar o lado selvagem dela ainda hoje.</p>
+  </div>
+</section>
+
+<!-- 19. OFERTA FINAL (BOTÃO 2) -->
+<section class="claro">
+  <div class="wrap">
+    <div class="oferta rv">
+      <img src="assets/combo.webp" alt="Apostila Protocolo do Desejo Selvagem com os 2 bônus" width="1000" height="655" decoding="async" class="combo-img">
+      <img class="logo-img" src="assets/logo-claro.webp" alt="Protocolo do Desejo Selvagem" width="700" height="174" decoding="async">
+      <div class="sep"></div>
+      <p class="de">De <s>R$ 87,00</s> hoje por:</p>
+      <p class="parcela">R$ 37,00</p>
+      <p class="vista">à vista ou em até 12x no cartão</p>
+      <a class="btn" data-checkout href="https://pay.kiwify.com.br/bLzNovP?src=pagina2">QUERO DESPERTAR O DESEJO DELA HOJE POR R$ 37</a>
+      <div class="sep"></div>
+      <div class="selos"><div><i>🛡️</i>Compra<br>Segura</div><div><i>🏅</i>Satisfação<br>Garantida</div><div><i>🔒</i>Privacidade<br>Protegida</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 20. FAQ -->
+<section class="branco">
+  <div class="wrap">
+    <h2 class="forte" style="margin-bottom:16px">Pode perguntar</h2>
+    <details><summary>Qual é a forma de pagamento?</summary><p>R$ 37,00 à vista no Pix ou no cartão. Se preferir, dá pra parcelar em até 12x no cartão.</p></details>
+    <details><summary>O pagamento é seguro?</summary><p>É sim. Quem processa o pagamento é a Kiwify, a plataforma por onde você compra.</p></details>
+    <details><summary>Funciona pra quem é tímido?</summary><p>Funciona pra quem é mais na dele também. Desejo não depende de falar muito. Tem cara calado que mexe com a mulher só no olhar, e isso também se aprende.</p></details>
+    <details><summary>Isso é manipulação?</summary><p>Não. É fazer ela se sentir bem, segura e curiosa do seu lado. Quem decide é ela, sempre. Se ela não quiser, não é não.</p></details>
+    <details><summary>Como vou acessar?</summary><p>Chega no seu e-mail logo depois da compra. Você abre no celular ou no computador, quando quiser.</p></details>
+    <details><summary>Tem garantia?</summary><p>Tem, 7 dias. Abriu, leu e não curtiu? É só pedir o dinheiro de volta pela plataforma. Sem drama.</p></details>
+  </div>
+</section>
+
+<!-- 21. RODAPÉ -->
+<footer>
+  <div class="wrap">
+    <img class="logo-img" src="assets/logo-escuro.webp" alt="Protocolo do Desejo Selvagem" width="700" height="174" decoding="async">
+    <p class="mt">Tem dúvidas? Entre em contato:<br><span class="email-nc">contato@volkdigital.com.br</span></p>
+    <p class="legal">Este site não é afiliado ao Facebook ou a qualquer entidade do Facebook. Depois que você sair do Facebook, a responsabilidade não é deles e sim do nosso site. A compra deste material não garante nenhum tipo de resultado: os resultados dependem da aplicação de cada pessoa.</p>
+    <p class="legal">Copyright © 2026 Todos os Direitos Reservados.</p>
+  </div>
+</footer>
+
+<script>
+// leva os dados do anúncio (utm) para o checkout, junto com a marca da página 2
+document.querySelectorAll('a[data-checkout]').forEach(a=>{const u=new URL(a.href);new URLSearchParams(location.search).forEach((v,k)=>{if(/^(utm_|fbclid$|sck$)/.test(k))u.searchParams.set(k,v)});a.href=u.href});
+// aparecer ao rolar
+// o bloco só sobe depois que as imagens dele carregaram (nada de imagem aparecendo pela metade)
+const mostra=el=>{const im=[...el.querySelectorAll('img')].filter(i=>!i.complete);if(!im.length)return el.classList.add('on');let n=im.length;const ok=()=>{if(--n<=0)el.classList.add('on')};im.forEach(i=>{i.addEventListener('load',ok,{once:true});i.addEventListener('error',ok,{once:true})});setTimeout(()=>el.classList.add('on'),2500)};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){mostra(e.target);io.unobserve(e.target)}}),{rootMargin:'0px 0px 15% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// ampliar prints ao toque
+document.querySelectorAll('.prova img').forEach(img=>img.addEventListener('click',()=>{
+  const o=document.createElement('div');o.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.97);z-index:99;overflow:auto;display:flex';
+  const i=img.cloneNode();i.removeAttribute('width');i.removeAttribute('height');i.style.cssText='margin:auto;flex:none;width:auto;height:auto;max-width:none;max-height:none;border-radius:10px';
+  const x=document.createElement('div');x.textContent='✕';x.style.cssText='position:fixed;top:10px;right:16px;color:#fff;font-size:28px;z-index:100';
+  o.appendChild(i);o.appendChild(x);o.onclick=()=>o.remove();document.body.appendChild(o);
+  const c=()=>{o.scrollLeft=(o.scrollWidth-o.clientWidth)/2;o.scrollTop=(o.scrollHeight-o.clientHeight)/2};i.complete?c():i.onload=c;
+}));
+// recap: risca um valor por vez e, por último, o total
+const rc=document.querySelector('.recap');
+if(rc){const ss=[...rc.querySelectorAll('s')];const ro=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){ro.disconnect();ss.forEach((el,i)=>setTimeout(()=>el.classList.add('risca'),300+i*450))}})},{rootMargin:'0px 0px -25% 0px'});ro.observe(rc)}
+</script>
+</body>
+</html>
