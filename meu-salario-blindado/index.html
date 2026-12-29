@@ -59,7 +59,7 @@ h3{font-size:20px;font-weight:600;color:var(--suave)}
 .forte{color:#222;font-weight:800}
 .escuro .forte{color:#fff}
 .vermelho{color:#bf1c18;font-weight:600}
-.verde{color:#01891d;font-weight:600}
+.verde{color:var(--cor);font-weight:600}
 .sub{color:#5b9dbd;font-size:16px;text-align:center;margin-top:12px}
 .mt{margin-top:18px}.mt2{margin-top:28px}
 p+p{margin-top:14px}
@@ -141,7 +141,7 @@ p+p{margin-top:14px}
 .oferta .de s{text-decoration-color:#e11;text-decoration-thickness:3px}
 .oferta .parcela{font-size:clamp(34px,10.5vw,46px);white-space:nowrap;font-weight:800;color:var(--preco);line-height:1.1;margin:6px 0}
 .oferta .vista{font-size:18px;color:#6a6a6a}
-.btn{display:block;width:100%;background:var(--cta);color:#fff;text-decoration:none;font-weight:800;font-size:17px;text-transform:uppercase;letter-spacing:.02em;padding:18px 16px;border-radius:14px;margin-top:18px;position:relative;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.15);transition:transform .15s}
+.btn{display:block;width:100%;background:var(--cta);color:#fff;text-decoration:none;font-weight:800;font-size:19px;line-height:1.25;text-transform:uppercase;letter-spacing:.02em;padding:18px 16px;border-radius:14px;margin-top:18px;position:relative;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.15);transition:transform .15s}
 .btn:active{transform:scale(.98)}
 .btn:after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:brilho 3.2s ease-in-out infinite}
 @keyframes brilho{0%,60%{left:-60%}100%{left:130%}}
@@ -160,7 +160,7 @@ p+p{margin-top:14px}
 .opcao h3{font-size:22px;text-align:center}
 .opcao .nome{text-align:center;font-size:20px;margin:6px 0 16px}
 .op1{background:linear-gradient(180deg,#fdeaea,#fff);border-bottom:4px solid #bf1c18}
-.op2{background:linear-gradient(180deg,#e7f6ea,#fff);border-bottom:4px solid #01891d}
+.op2{background:linear-gradient(180deg,#f2f7f3,#fff);border-bottom:4px solid #b9d8c0}
 
 /* criador */
 .criador p{font-size:16.5px}
@@ -186,7 +186,7 @@ footer a{color:#fff}
 
 
 /* ===== Copiloto IA: teal + vermelhão ===== */
-:root{--cor:#14917b;--cor-2:#e3261b;--grad:linear-gradient(135deg,#1fae94,#0e7a67);--escuro:#1f2a28;--cta:#e3261b;--preco:#e3261b;--fundo:#eef6f3}
+:root{--cor:#14917b;--cor-2:#e3261b;--grad:linear-gradient(135deg,#1fae94,#0e7a67);--escuro:#1f2a28;--cta:#e3261b;--preco:#0e7a67;--fundo:#eef6f3}
 .marca{font-weight:800;font-size:26px;color:#1f2a28;letter-spacing:-.02em;text-align:center}
 .marca span{color:#fff;background:var(--grad);border-radius:8px;padding:0 8px;margin-left:4px}
 .marca.claro-txt{color:#fff}
@@ -337,14 +337,14 @@ poe(0);new IntersectionObserver(function(e){clearTimeout(t);if(e[0].isIntersecti
 </section>
 
 <!-- 9. ENTREGÁVEIS -->
-<div class="faixa"><div class="wrap"><h2>Veja tudo que você vai receber no Meu Salário Blindado:</h2></div></div>
+<div class="faixa"><div class="wrap"><h2>Rode o seu Copiloto todos os dias e faça o seu dinheiro render mais:</h2></div></div>
 <section class="claro">
   <div class="wrap cards">
-    <div class="card rv"><h3>Raio-X do Mês: veja pra onde foi seu dinheiro em 2 minutos</h3><p>Você terá acesso a um agente que organiza seus gastos, mostra onde o salário está escapando e cria um mapa em imagem do seu mês pra salvar no celular.</p><div class="painel"><img src="assets/m-raiox.webp" alt="Agente Raio-X Do Mês" decoding="async"></div></div>
-    <div class="card rv"><h3>Plano do Salário: cada real com destino certo</h3><p>Você vai receber um plano feito pro seu salário, dizendo quanto vai pra conta, pro mercado, pra dívida e quanto sobra.</p><div class="painel"><img src="assets/m-plano.webp" alt="Agente Plano Do Salário" decoding="async"></div></div>
-    <div class="card rv"><h3>Posso Comprar? A resposta antes de passar o cartão</h3><p>É só perguntar. Com poucos cliques, você sabe se aquela compra cabe no mês ou vai virar dor de cabeça.</p><div class="painel"><img src="assets/m-posso.webp" alt="Agente Posso Comprar?" decoding="async"></div></div>
-    <div class="card rv"><h3>SOS Imprevisto: o que fazer quando o pneu fura</h3><p>Você terá um passo a passo na hora do aperto, pra resolver o imprevisto sem cair em mais um empréstimo.</p><div class="painel"><img src="assets/m-sos.webp" alt="Agente Sos Imprevisto" decoding="async"></div></div>
-    <div class="card rv"><h3>Próximo Salário: comece o mês que vem na frente</h3><p>Você vai receber o plano do próximo mês antes do dinheiro cair, pra ele chegar com destino e não com dono.</p><div class="painel"><img src="assets/m-proximo.webp" alt="Agente Próximo Salário" decoding="async"></div></div>
+    <div class="card rv"><h3>Raio-X do Mês: ache em 2 minutos o dinheiro que está escapando</h3><p>Você para de se perguntar "pra onde foi meu salário?". Vê na hora onde ele some, o que já dá pra cortar, e salva no celular um mapa em imagem do seu mês.</p><div class="painel"><img src="assets/m-raiox.webp" alt="Agente Raio-X Do Mês" decoding="async"></div></div>
+    <div class="card rv"><h3>Plano do Salário: chegue no dia 15 com dinheiro na conta</h3><p>Você sabe quanto vai pra conta, pro mercado e pra dívida, e quanto fica pra você. O salário para de sumir e começa a durar.</p><div class="painel"><img src="assets/m-plano.webp" alt="Agente Plano Do Salário" decoding="async"></div></div>
+    <div class="card rv"><h3>Posso Comprar? Compre sem culpa e sem susto na fatura</h3><p>Pergunte antes de passar o cartão. Se cabe no mês, você compra em paz. Se não cabe, você acabou de escapar de mais uma parcela.</p><div class="painel"><img src="assets/m-posso.webp" alt="Agente Posso Comprar?" decoding="async"></div></div>
+    <div class="card rv"><h3>SOS Imprevisto: resolva o aperto sem pedir dinheiro emprestado</h3><p>O pneu furou, o remédio apareceu? Você sabe o que fazer na hora, sem desespero e sem correr direto pro empréstimo.</p><div class="painel"><img src="assets/m-sos.webp" alt="Agente Sos Imprevisto" decoding="async"></div></div>
+    <div class="card rv"><h3>Próximo Salário: comece o mês na frente, e não devendo</h3><p>Antes do dinheiro cair, você já decidiu pra onde ele vai. É assim que começa a sobrar, um mês depois do outro.</p><div class="painel"><img src="assets/m-proximo.webp" alt="Agente Próximo Salário" decoding="async"></div></div>
   </div>
 </section>
 
